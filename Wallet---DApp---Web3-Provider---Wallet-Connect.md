@@ -22,7 +22,15 @@
 - https://github.com/trustwallet/wallet-connect-swift/blob/master/WalletConnect/WalletConnect.h
 
 
-## flutter websocket: 
+## flutter: 
+
+
+### webview: 
+
+- https://stackoverflow.com/questions/53689662/flutter-webview-two-way-communication-with-javascript/55114952#55114952
+- https://stackoverflow.com/questions/13845528/calling-javascript-from-dart
+
+### websocket: 
 
 - https://flutter.dev/docs/cookbook/networking/web-sockets
 - https://stackoverflow.com/questions/64119080/how-to-use-websockets-and-socket-io-with-flutter
