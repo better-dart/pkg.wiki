@@ -7,6 +7,11 @@
 ## projects: 
 
 - https://github.com/Vove7/yyets_flutter
+- https://github.com/flute/zhihu_flutter
+- https://github.com/xujiyou/zhihu-flutter
+
+
+
 
 ### wallet: 
 
@@ -17,12 +22,15 @@
 - https://github.com/lonerchen/my_wallet
     - web3
 - https://github.com/lonerchen/flutter_web3view
-
+- https://github.com/youwallet/wallet
 
 
 
 
 ## libs: 
 
+### UI: 
 
-
+- https://github.com/ionicfirebaseapp/getwidget
+    - 质量很一般, 写的太死板.
+- https://github.com/YYFlutter/flutter-ui
