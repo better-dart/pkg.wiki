@@ -63,3 +63,16 @@
 ### 其他: 
 
 - 
+
+
+## 常用 flutter 组件: 
+
+- http://laomengit.com/flutter/widgets/widgets_structure.html
+- Scaffold
+- CustomScrollView: http://laomengit.com/flutter/widgets/CustomScrollView.html
+- ListView
+- ListTile
+- GridView
+
+
+
