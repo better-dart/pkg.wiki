@@ -23,6 +23,19 @@
 - https://github.com/jonataslaw/getx/blob/master/README.zh-cn.md
 - https://github.com/hhstore/blog/issues/235
 
+### docs: 
+
+- 路由管理: https://github.com/jonataslaw/getx/blob/master/documentation/zh_CN/route_management.md
+- 状态管理: https://github.com/jonataslaw/getx/blob/master/documentation/zh_CN/state_management.md
+- 依赖管理: https://github.com/jonataslaw/getx/blob/master/documentation/zh_CN/dependency_management.md
+
+### get_cli: 
+
+- https://github.com/jonataslaw/get_cli
+- GetX 的脚手架, 生成模块代码目录. 
+
+
+
 ## UI 组件: 
 
 - https://github.com/toly1994328/FlutterUnit
