@@ -28,6 +28,7 @@
 
 - https://github.com/mabDc/eso
 - https://github.com/honjow/FEhViewer
+    - 动漫图片
 
 
 ### wallet: 
